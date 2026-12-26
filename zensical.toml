@@ -19,8 +19,8 @@ extra_css = ["assets/stylesheets/fetchloom.css"]
 
 [project.extra]
 generator = false
-# the landing page the header links to as "Website"; empty shows no link. set it once the page is live
-landing_url = ""
+# the landing page the header links to as "Website"; empty shows no link
+landing_url = "https://kairoslab.in/fetchloom"
 
 [project.plugins.literate-nav]
 nav_file = "SUMMARY.md"
