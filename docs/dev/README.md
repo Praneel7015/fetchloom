@@ -65,7 +65,7 @@ CI runs these checks too, plus what a laptop can't: Windows, macOS, extra filesy
 | `skills/` | `fetchloom/SKILL.md`, the guide for coding agents. |
 | `.github/` | Workflows, issue and pull request templates, the security policy and the scripts the workflows call. |
 | `.config/` | Settings for cargo-deny (`deny.toml` holds the allowed licenses), cargo-about and nextest. |
-| `.typos.toml`, `.clippy.toml`, `.gitattributes`, `.gitignore` | Settings for typos, clippy and git. |
+| `.typos.toml`, `.clippy.toml`, `.gitattributes`, `.gitignore`, `.coderabbit.yaml` | Settings for typos, clippy, git and the CodeRabbit review app. |
 | `Cargo.toml`, `Cargo.lock`, `rust-toolchain.toml` | The crate, its pinned dependencies, the release profile and the pinned compiler. |
 | `build.rs` | Stamps the commit a build came from into `--version -v`. |
 | `pyproject.toml` | Builds the Python wheels with maturin, which ships the executable inside them. |
